@@ -1,4 +1,4 @@
-﻿namespace Task1_3
+﻿namespace Task_1_2
 {
     internal class Program
     {
