@@ -78,7 +78,6 @@
                 Console.WriteLine($"\nПлощадь круга: S = PI * {r}^2 = {area:F3}");
             }
         }
-
         static void Main(string[] args)
         {
 
